@@ -1,0 +1,31 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #9ec3db, #b4c6db);
+  color: #60a539;
+  font-family: 'Sarabun', sans-serif;
+  text-align: center;
+}
+
+h2 {
+  color: #177da5;
+  font-size: 20px;
+}
+
+.name {
+  min-height: 4vh;
+  margin: 0;
+  color: #22ac72;
+  font-family: 'Sarabun', sans-serif;
+  text-align: center;
+}
+
+img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #177da5;
+  margin-top: 15px;
+}
+ 
